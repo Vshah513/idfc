@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "brief": {
+    "dimensionality": [
+      "2d",
+      "3d"
+    ],
+    "mood": [
+      "luxe",
+      "welcoming"
+    ],
+    "tone": [
+      "dark",
+      "light"
+    ],
+    "motionEnergy": [
+      "expressive"
+    ],
+    "density": [
+      "balanced"
+    ]
+  },
+  "styleId": "halbach-style",
+  "tokens": {
+    "gl-bg": "#ffffff",
+    "gl-surface": "#f4f6fa",
+    "gl-ink": "#0b1b36",
+    "gl-muted": "#526079",
+    "gl-accent": "#b78a3a",
+    "gl-accent-on-dark": "#d8bd85",
+    "gl-dark": "#0b1f44",
+    "gl-font-display": "Petrona 300",
+    "gl-font-body": "Geist 400/500",
+    "gl-ease": "cubic-bezier(0.2, 0.7, 0.2, 1)"
+  },
+  "direction": {
+    "memoryLine": "A gold-dust elephant breaks apart, becomes the Earth, flies to Mombasa and lands you inside the real shop.",
+    "refuse": {
+      "acknowledged": true,
+      "exceptions": [
+        "More than one WebGL scene on a page: each loads only when it is near and pauses when it is off screen"
+      ]
+    }
+  },
+  "placed": [
+    {
+      "sectionId": "home-journey",
+      "slot": 0,
+      "compositionId": "forma-hero",
+      "techniqueFrom": [
+        "dot-globe",
+        "depth-swarm",
+        "studio-globe"
+      ]
+    },
+    {
+      "sectionId": "home-introduction",
+      "slot": 1,
+      "compositionId": "artist-about"
+    },
+    {
+      "sectionId": "home-business",
+      "slot": 2,
+      "from": "departure-board"
+    },
+    {
+      "sectionId": "home-passes",
+      "slot": 3,
+      "from": "boarding-pass",
+      "techniqueFrom": [
+        "holo-card"
+      ]
+    },
+    {
+      "sectionId": "home-product-ring",
+      "slot": 4,
+      "from": "mirror-hall"
+    },
+    {
+      "sectionId": "home-outlets",
+      "slot": 5,
+      "compositionId": "baseline-facilities"
+    },
+    {
+      "sectionId": "home-vision",
+      "slot": 6,
+      "compositionId": "lumora-about"
+    },
+    {
+      "sectionId": "page-openings",
+      "slot": 0,
+      "techniqueFrom": [
+        "depth-swarm"
+      ]
+    },
+    {
+      "sectionId": "about-values",
+      "slot": 1,
+      "compositionId": "artist-process"
+    },
+    {
+      "sectionId": "products-index",
+      "slot": 1,
+      "compositionId": "artist-exhibitions"
+    },
+    {
+      "sectionId": "locations-clock-wall",
+      "slot": 2,
+      "techniqueFrom": [
+        "studio-globe",
+        "voxel-cube"
+      ]
+    },
+    {
+      "sectionId": "partnerships-areas",
+      "slot": 2,
+      "from": "departure-board"
+    },
+    {
+      "sectionId": "contact-form",
+      "slot": 1,
+      "from": "lets-get-in-touch"
+    },
+    {
+      "sectionId": "contact-live-pass",
+      "slot": 1,
+      "from": "boarding-pass"
+    },
+    {
+      "sectionId": "not-found",
+      "slot": 0,
+      "from": "sable"
+    },
+    {
+      "sectionId": "footer",
+      "slot": 99,
+      "compositionId": "lumora-footer",
+      "toolLook": {
+        "kind": "sky-clouds",
+        "preset": "Moonlit Night"
+      }
+    }
+  ],
+  "media": [],
+  "critic": [
+    {
+      "stage": "composed",
+      "verdict": "fix",
+      "fixes": [
+        {
+          "fix": "Shopfront photo cropped the company sign: now a full-sign crop beside the clock wall",
+          "status": "resolved"
+        },
+        {
+          "fix": "A cigarette carton was visible in one photo: photo replaced, all others re-inspected at full size",
+          "status": "resolved"
+        },
+        {
+          "fix": "Map section did not invite investors: text rewritten with a caption under the map",
+          "status": "resolved"
+        },
+        {
+          "fix": "Large elephant dominated the vision section: reduced, kept in full colour as the brief asks",
+          "status": "resolved"
+        },
+        {
+          "fix": "Products photos were uneven: regular 2 / 4 / 2 grid, cosmetics and tobacco as text",
+          "status": "resolved"
+        },
+        {
+          "fix": "Partnerships closing call to action was weak and repeated by the footer: navy band, footer invitation hidden there",
+          "status": "resolved"
+        },
+        {
+          "fix": "WhatsApp button covered content: icon only, steps aside at the footer and clock strip",
+          "status": "resolved"
+        },
+        {
+          "fix": "Contact form came after the topic list on phones: form first",
+          "status": "resolved"
+        },
+        {
+          "fix": "Outlet tabs did not fit on phones: three across",
+          "status": "resolved"
+        }
+      ],
+      "keep": "The live block world map"
+    },
+    {
+      "stage": "motion",
+      "verdict": "fix",
+      "fixes": [
+        {
+          "fix": "Outlet photos arrived after their reveal: loaded before the tabs are reached",
+          "status": "resolved"
+        },
+        {
+          "fix": "WhatsApp button covered a city button: steps aside at the city buttons",
+          "status": "resolved"
+        },
+        {
+          "fix": "Photo viewer could show an empty frame: neighbouring photos preloaded",
+          "status": "resolved"
+        },
+        {
+          "fix": "Become a supplier wrapped with a stray arrow on phones: arrow stays with the word",
+          "status": "resolved"
+        },
+        {
+          "fix": "Business photo jumped back on a quick sweep: short hover pause, newest photo always on top",
+          "status": "resolved"
+        },
+        {
+          "fix": "Mobile menu closed in one frame: short reverse wipe",
+          "status": "resolved"
+        }
+      ],
+      "keep": "The live block world map"
+    },
+    {
+      "stage": "motion",
+      "verdict": "fix",
+      "fixes": [
+        {
+          "fix": "Phone headline lost its last letter and full stop: smaller, and its mask no longer cuts sideways",
+          "status": "resolved"
+        },
+        {
+          "fix": "Departure board clock was blank on phones: a rule hiding the city name also hid the digits",
+          "status": "resolved"
+        },
+        {
+          "fix": "Entering the shop looked like a pasted picture: the room opens out of the doorway early with a soft edge while the front darkens",
+          "status": "resolved"
+        },
+        {
+          "fix": "WhatsApp button covered controls: steps aside at the ring and the passes, and while reading down a page on small screens",
+          "status": "resolved"
+        },
+        {
+          "fix": "Moon flattened on phone Partnerships: canvas moved instead of resized",
+          "status": "resolved"
+        },
+        {
+          "fix": "Photo ring showed one cabinet twice and rested off centre: photo replaced, order changed, always settles on a photo",
+          "status": "resolved"
+        },
+        {
+          "fix": "City names hard to read over the gold globe: navy plates",
+          "status": "resolved"
+        },
+        {
+          "fix": "Shop-floor photo repeated: new photos on About, Outlet 2 opens with its carvings",
+          "status": "resolved"
+        }
+      ],
+      "keep": "The Contact pass that fills in, tears and is stamped"
+    }
+  ],
+  "notes": "Second version. The first was turned down as too basic. Halbach is still the Style, re-tinted from the client's navy and gold elephant. Departure Board, Mirror Hall and Boarding Pass are ported from their sources with the client's own content; the Sky Clouds engine is unchanged. Photographs are the client's own; nothing was generated and no credits were spent. The critic entries before this version refer to the first version."
+}
