@@ -30,7 +30,7 @@ export default function About() {
       </section>
       <div className="wrap duo">
         <Plate photo={photos.apparel} sizes="(min-width: 640px) 68vw, 100vw" className="drift" pos="30% 50%" />
-        <Plate photo={photos.interior3} sizes="(min-width: 640px) 60vw, 110vw" pos="60% 50%" className="drift drift-2" />
+        <Plate photo={photos.interior4} sizes="(min-width: 640px) 60vw, 110vw" pos="60% 50%" className="drift drift-2" />
       </div>
       <section className="mist sec">
         <div className="wrap purpose">

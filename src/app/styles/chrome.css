@@ -8,6 +8,9 @@
 .logo { display: inline-flex; align-items: center; gap: 12px; }
 .logo img { width: 50px; height: 50px; }
 .logo-word { width: 82px; height: 26px; }
+.logo-name { font: 500 1.1875rem/1.08 var(--display); letter-spacing: -0.01em; white-space: nowrap; }
+.logo-name span { display: block; }
+@media (max-width: 379px) { .logo:has(.logo-name) { gap: 8px; } .logo:has(.logo-name) img { width: 40px; height: 40px; } .logo-name { font-size: 1rem; } }
 .header-nav { display: none; align-items: center; gap: clamp(16px, 1.75vw, 30px); }
 .header-nav a { position: relative; padding: 12px 0; font-size: 0.9375rem; font-weight: 500; white-space: nowrap; }
 .header-nav a::after { content: ""; position: absolute; inset: auto 0 6px; height: 1px; background: var(--gold); scale: 0 1; transform-origin: left; transition: scale var(--mid) var(--ease); }

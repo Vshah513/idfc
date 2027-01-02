@@ -18,12 +18,17 @@ import shopfront from "@/assets/photos/o1-shopfront.jpg";
 import jewellery from "@/assets/photos/o2-jewellery.jpg";
 import snacks2 from "@/assets/photos/o2-snacks.jpg";
 import drinks2 from "@/assets/photos/o2-drinks.jpg";
-import interior3 from "@/assets/photos/o3-interior.jpg";
-import teaCoffee3 from "@/assets/photos/o3-tea-coffee.jpg";
-import snacks3 from "@/assets/photos/o3-snacks.jpg";
-import crisps from "@/assets/photos/o3-crisps.jpg";
-import drinks3 from "@/assets/photos/o3-drinks.jpg";
-import kenyanSpirits from "@/assets/photos/o3-kenyan-spirits.jpg";
+import shopfront3 from "@/assets/photos/o3-shopfront.jpg";
+import fragranceJewellery from "@/assets/photos/o3-fragrance-jewellery.jpg";
+import counter3 from "@/assets/photos/o3-counter.jpg";
+import fragrance3 from "@/assets/photos/o3-fragrance.jpg";
+import souvenirCase from "@/assets/photos/o3-souvenir-case.jpg";
+import gifts3 from "@/assets/photos/o3-gifts.jpg";
+import interior4 from "@/assets/photos/o4-interior.jpg";
+import drinks4 from "@/assets/photos/o4-drinks.jpg";
+import snacks4 from "@/assets/photos/o4-snacks.jpg";
+import teaCoffee4 from "@/assets/photos/o4-tea-coffee.jpg";
+import shopfront4 from "@/assets/photos/o4-shopfront.jpg";
 
 export interface Photo {
   src: StaticImageData;
@@ -52,12 +57,17 @@ export const photos = {
   jewellery: p(jewellery, "Jewellery case", "Glass display case with silver chains and necklaces"),
   snacks2: p(snacks2, "Chocolate and snacks", "Wooden shelves of chocolate, sweets and crisps"),
   drinks2: p(drinks2, "Chilled drinks", "Tall glass fridges stocked with soft drinks, juice and water"),
-  interior3: p(interior3, "Shop floor", "Inside IDFC Outlet 3, with lit shelves on the left and a wall of drinks fridges"),
-  teaCoffee3: p(teaCoffee3, "Tea, coffee and chocolate", "Lit shelves of Kenyan tea and coffee, nuts and chocolate"),
-  snacks3: p(snacks3, "Snacks", "Lit shelves of crisps, chocolate and biscuits"),
-  crisps: p(crisps, "Crisps and biscuits", "Lit shelves of crisps, biscuits and sweets"),
-  drinks3: p(drinks3, "Fresh and cold", "Row of chilled drinks fridges in IDFC Outlet 3"),
-  kenyanSpirits: p(kenyanSpirits, "Spirits", "Shelves of bottled spirits in IDFC Outlet 3"),
+  shopfront3: p(shopfront3, "Shopfront", "IDFC Outlet 3 seen from the lounge, with lit shelves, a blue globe and djembe drums in its windows"),
+  fragranceJewellery: p(fragranceJewellery, "Fragrance and jewellery", "Glass cases of rings, chains and bracelets in front of lit fragrance shelves"),
+  counter3: p(counter3, "Gift wall and counter", "Glass counter in front of dark wooden shelves of carved figures, plates and Kenya mugs"),
+  fragrance3: p(fragrance3, "Fragrance wall", "Lit glass shelves of boxed international fragrances along one wall"),
+  souvenirCase: p(souvenirCase, "Souvenir case", "Glass case of beaded, carved and painted Kenyan souvenirs"),
+  gifts3: p(gifts3, "Shop floor", "Inside IDFC Outlet 3, with a wooden wall of African figures, a souvenir case, jewellery and fragrances"),
+  interior4: p(interior4, "Shop floor", "Inside IDFC Outlet 4, with lit shelves of snacks, chocolate and tea beside drinks fridges"),
+  drinks4: p(drinks4, "Fresh and cold", "Drinks fridges stocked with soft drinks, juice and water in IDFC Outlet 4"),
+  snacks4: p(snacks4, "Chocolate and snacks", "Lit shelves of crisps, chocolate, biscuits and sweets"),
+  teaCoffee4: p(teaCoffee4, "Kenyan tea and coffee", "Lit shelves of Kericho Gold tea and packaged Kenyan coffee"),
+  shopfront4: p(shopfront4, "Shopfront", "IDFC Outlet 4 through its glass front, with lit shelves on both sides and drinks fridges at the back"),
 } satisfies Record<string, Photo>;
 
 /** Outlet names are placeholders until the client confirms shop names or numbers. */
@@ -66,6 +76,8 @@ export const outlets = [
     photos: [photos.storefront, photos.counter, photos.souvenirs, photos.apparel, photos.lounge, photos.teaCoffee1, photos.interior1, photos.fragrance, photos.confectionery] },
   { id: "outlet-2", name: "Outlet 2", cover: photos.carvings, note: "Gifts, carvings and jewellery",
     photos: [photos.carvings, photos.spirits, photos.kenyan, photos.snacks2, photos.jewellery, photos.drinks2, photos.interior2] },
-  { id: "outlet-3", name: "Outlet 3", cover: photos.interior3, note: "Snacks, tea, coffee and drinks",
-    photos: [photos.teaCoffee3, photos.interior3, photos.snacks3, photos.crisps, photos.kenyanSpirits, photos.drinks3] },
+  { id: "outlet-3", name: "Outlet 3", cover: photos.shopfront3, note: "Fragrance, jewellery and gifts",
+    photos: [photos.shopfront3, photos.fragranceJewellery, photos.counter3, photos.fragrance3, photos.souvenirCase, photos.gifts3] },
+  { id: "outlet-4", name: "Outlet 4", cover: photos.shopfront4, note: "Snacks, tea, coffee and drinks",
+    photos: [photos.interior4, photos.drinks4, photos.snacks4, photos.teaCoffee4, photos.shopfront4] },
 ];

@@ -27,14 +27,14 @@ export const retailCategories = [
 
 export const productCategories: { title: string; photo?: Photo; pos?: string; text?: string }[] = [
   { title: "African Gifts, Crafts & Souvenirs", photo: photos.souvenirs },
-  { title: "Kenyan Tea, Coffee & Speciality Products", photo: photos.teaCoffee3 },
+  { title: "Kenyan Tea, Coffee & Speciality Products", photo: photos.teaCoffee4 },
   { title: "Clothing, Accessories & Travel Essentials", photo: photos.apparel },
   { title: "Jewellery & Watches", photo: photos.jewellery },
   { title: "Perfumes & Fragrances", photo: photos.fragrance },
-  { title: "Wines, Spirits & Beverages", photo: photos.drinks3, pos: "92% 60%" },
+  { title: "Wines, Spirits & Beverages", photo: photos.spirits },
   { title: "Cosmetics & Beauty Products", text: "Beauty, cosmetic and personal care products, where available." },
   { title: "Chocolates & Confectionery", photo: photos.snacks2 },
-  { title: "Snacks & Refreshments", photo: photos.crisps },
+  { title: "Snacks & Refreshments", photo: photos.snacks4 },
   { title: "Tobacco Products", text: "Supplied and handled in accordance with applicable laws and regulatory requirements." },
 ];
 

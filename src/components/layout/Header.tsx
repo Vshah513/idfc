@@ -44,7 +44,7 @@ export function Header() {
   return (
     <header className="header" data-hidden={hidden && !open} data-clear={clear}>
       <div className="wrap header-in">
-        <Link href="/" className="header-logo" aria-label={`${site.name}, home`}><Logo tone="navy" /></Link>
+        <Link href="/" className="header-logo" aria-label={`${site.name}, home`}><Logo tone="navy" full /></Link>
         <nav aria-label="Main" className="header-nav">
           {nav.slice(0, -1).map((n) => <Link key={n.href} href={n.href} aria-current={current(n.href)}>{n.label}</Link>)}
         </nav>
@@ -57,7 +57,7 @@ export function Header() {
       </div>
       <dialog ref={menu} className="menu" aria-label="Menu" onClose={() => setOpen(false)}>
         <div className="menu-top wrap">
-          <Logo tone="navy" />
+          <Logo tone="navy" full />
           <button type="button" className="menu-btn" onClick={() => menu.current?.close()}>
             Close
             <span className="menu-icon menu-icon-x" aria-hidden="true"><i /><i /></span>

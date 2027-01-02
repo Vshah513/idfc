@@ -11,11 +11,14 @@ export function Wordmark({ className }: { className?: string }) {
   );
 }
 
-export function Logo({ tone = "page" }: { tone?: "page" | "navy" }) {
+/** `full` spells the company name out beside the mark, for the header and menu. */
+export function Logo({ tone = "page", full = false }: { tone?: "page" | "navy"; full?: boolean }) {
   return (
     <span className="logo">
       <Image src={tone === "navy" ? onNavy : navy} alt="" width={52} height={52} unoptimized loading="eager" />
-      <Wordmark className="logo-word" />
+      {full
+        ? <span className="logo-name"><span>International</span> <span>Duty Free Complex</span></span>
+        : <Wordmark className="logo-word" />}
     </span>
   );
 }

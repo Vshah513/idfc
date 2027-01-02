@@ -10,7 +10,7 @@ import { WhatsAppButton } from "@/components/layout/WhatsApp";
 import { site } from "@/content/site";
 import "./globals.css";
 
-const petrona = Petrona({ subsets: ["latin", "latin-ext"], weight: "300", variable: "--font-petrona", display: "swap" });
+const petrona = Petrona({ subsets: ["latin", "latin-ext"], weight: ["300", "500"], variable: "--font-petrona", display: "swap" });
 const geist = Geist({ subsets: ["latin", "latin-ext"], weight: ["400", "500"], variable: "--font-geist", display: "swap" });
 
 export const metadata: Metadata = {

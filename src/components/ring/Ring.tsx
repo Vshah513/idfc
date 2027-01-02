@@ -8,7 +8,7 @@ import { photos, type Photo } from "@/content/photos";
 
 export interface RingItem { name: string; photo: Photo; x?: number }
 const items: RingItem[] = [
-  { name: "Kenyan tea and coffee", photo: photos.teaCoffee3, x: 0.9 },
+  { name: "Kenyan tea and coffee", photo: photos.teaCoffee4 },
   { name: "African carvings", photo: photos.carvings, x: 0.8 },
   { name: "Chocolate and confectionery", photo: photos.snacks2, x: 0.4 },
   { name: "Kenya T-shirts", photo: photos.apparel, x: 0.25 },
@@ -16,7 +16,7 @@ const items: RingItem[] = [
   { name: "Chilled drinks", photo: photos.drinks2, x: 0.3 },
   { name: "Mugs, soapstone and beadwork", photo: photos.souvenirs, x: 0.7 },
   { name: "Fragrances", photo: photos.fragrance },
-  { name: "Crisps and biscuits", photo: photos.crisps, x: 0.4 },
+  { name: "Crisps and biscuits", photo: photos.snacks4 },
 ];
 const Scene = dynamic(() => import("./RingScene"), { ssr: false });
 
