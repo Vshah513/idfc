@@ -33,9 +33,9 @@ export default function Home() {
           </div>
         </div>
         <div className="triptych">
-          <Plate photo={photos.teaCoffee1} sizes="(min-width: 768px) 46vw, 100vw" pos="30% 50%" className="drift" />
-          <Plate photo={photos.kenyan} sizes="(min-width: 768px) 30vw, 60vw" pos="50% 0%" className="drift drift-2" />
-          <Plate photo={photos.souvenirs} sizes="(min-width: 768px) 60vw, 90vw" pos="70% 50%" className="drift drift-3" />
+          <Plate photo={photos.interior4} sizes="(min-width: 768px) 50vw, 100vw" pos="50% 60%" className="drift" />
+          <Plate photo={photos.teaCoffee4} sizes="(min-width: 768px) 30vw, 60vw" pos="50% 40%" className="drift drift-2" />
+          <Plate photo={photos.fragranceJewellery} sizes="(min-width: 768px) 30vw, 60vw" pos="90% 50%" className="drift drift-3" />
         </div>
       </section>
 

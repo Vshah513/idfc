@@ -9,13 +9,13 @@ import { photos, type Photo } from "@/content/photos";
 export interface RingItem { name: string; photo: Photo; x?: number }
 const items: RingItem[] = [
   { name: "Kenyan tea and coffee", photo: photos.teaCoffee4 },
-  { name: "African carvings", photo: photos.carvings, x: 0.8 },
-  { name: "Chocolate and confectionery", photo: photos.snacks2, x: 0.4 },
-  { name: "Kenya T-shirts", photo: photos.apparel, x: 0.25 },
-  { name: "Jewellery", photo: photos.jewellery, x: 0.5 },
-  { name: "Chilled drinks", photo: photos.drinks2, x: 0.3 },
-  { name: "Mugs, soapstone and beadwork", photo: photos.souvenirs, x: 0.7 },
-  { name: "Fragrances", photo: photos.fragrance },
+  { name: "African figures", photo: photos.figures3 },
+  { name: "Chocolate and confectionery", photo: photos.chocolate4 },
+  { name: "Djembe drums", photo: photos.drums3 },
+  { name: "Jewellery", photo: photos.jewellery3, x: 0.6 },
+  { name: "Chilled drinks", photo: photos.drinks4, x: 0.55 },
+  { name: "Kenyan souvenirs", photo: photos.souvenirCase },
+  { name: "Fragrances", photo: photos.fragrance3 },
   { name: "Crisps and biscuits", photo: photos.snacks4 },
 ];
 const Scene = dynamic(() => import("./RingScene"), { ssr: false });

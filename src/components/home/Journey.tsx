@@ -10,9 +10,9 @@ import { site } from "@/content/site";
 import type { Gold } from "@/lib/gold/engine";
 import { clock, useMinute } from "@/lib/time";
 
-/* The open doorway in the shopfront photograph, in its own pixels (1600 × 655). */
-const SHOT = { w: 1600, h: 655 };
-const DOOR = { x0: 1080, x1: 1229, y0: 249, y1: 571 };
+/* The open doorway in the shopfront photograph, in its own pixels (1600 × 1200). */
+const SHOT = { w: 1600, h: 1200 };
+const DOOR = { x0: 496, x1: 998, y0: 228, y1: 980 };
 const home = cities.find((c) => c.id === "mombasa")!;
 const others = cities.filter((c) => c !== home);
 
@@ -69,7 +69,7 @@ export function Journey() {
         const cx = (DOOR.x0 + DOOR.x1) / 2, cy = (DOOR.y0 + DOOR.y1) / 2;
         const z1 = Math.max(W / ((DOOR.x1 - DOOR.x0) * k), H / ((DOOR.y1 - DOOR.y0) * k)) * 1.04, z = Math.pow(z1, walk);
         const near = (1 / z - 1 / z1) / (1 - 1 / z1);
-        const half = W / (2 * k), pan = lerp(W < 760 ? 330 : 520, W < 760 ? 1090 : 900, smooth(span(s, 2.15, 2.95)));
+        const half = W / (2 * k), pan = lerp(W < 760 ? 330 : 520, cx, smooth(span(s, 2.15, 2.95)));
         const fx = cx + (clamp(pan, half, SHOT.w - half) - cx) * near, fy = cy + (SHOT.h / 2 - cy) * near;
         const zoom = k * z * (1.12 - 0.12 * open);
         front.style.transform = `translate(${(W / 2 - fx * zoom).toFixed(2)}px, ${(H / 2 - fy * zoom).toFixed(2)}px) scale(${zoom.toFixed(4)})`;
@@ -175,13 +175,13 @@ export function Journey() {
         <p className="jr-line wrap"><span>Connecting Global Brands, Travellers and Business Opportunities.</span></p>
         <div className="jr-shop">
           <div className="jr-front">
-            <Image src={photos.storefront.src} alt={photos.storefront.alt} width={SHOT.w} height={SHOT.h} sizes="(min-width: 760px) 1600px, 1280px" quality={85} loading="eager" />
+            <Image src={photos.entrance3.src} alt={photos.entrance3.alt} width={SHOT.w} height={SHOT.h} sizes="(min-width: 760px) 1600px, 1280px" quality={85} loading="eager" />
           </div>
           <i className="jr-shade" />
           <div className="jr-room">
             <div className="jr-inside">
-              <Image className="jr-wide" src={photos.interior1.src} alt={photos.interior1.alt} fill sizes="(orientation: landscape) 100vw, 1px" quality={85} loading="eager" />
-              <Image className="jr-tall" src={photos.counter.src} alt={photos.counter.alt} fill sizes="(orientation: portrait) 130vw, 1px" quality={85} loading="eager" />
+              <Image className="jr-wide" src={photos.gifts3.src} alt={photos.gifts3.alt} fill sizes="(orientation: landscape) 100vw, 1px" quality={85} loading="eager" />
+              <Image className="jr-tall" src={photos.floorTall3.src} alt={photos.floorTall3.alt} fill sizes="(orientation: portrait) 130vw, 1px" quality={85} loading="eager" />
             </div>
           </div>
           <div className="jr-cap">

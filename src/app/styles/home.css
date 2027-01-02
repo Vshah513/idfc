@@ -24,8 +24,8 @@
 .jr-tag[data-home="true"] b { left: 16px; top: -1.05em; padding: 5px 10px 6px; background: var(--champagne); color: var(--navy); font-size: 0.9375rem; }
 .jr-tag[data-home="true"] time { color: inherit; }
 .jr-shop { position: absolute; inset: 0; overflow: hidden; visibility: hidden; background: var(--navy); }
-.jr-front { position: absolute; left: 0; top: 0; width: 1600px; height: 655px; transform-origin: 0 0; will-change: transform; }
-.jr-front img { width: 1600px; max-width: none; height: 655px; }
+.jr-front { position: absolute; left: 0; top: 0; width: 1600px; height: 1200px; transform-origin: 0 0; will-change: transform; }
+.jr-front img { width: 1600px; max-width: none; height: 1200px; }
 .jr-shade { position: absolute; inset: 0; background: #060f24; opacity: 0; }
 .jr-room { position: absolute; inset: 0; overflow: hidden; mask-composite: intersect; }
 .jr-inside { position: absolute; inset: 0; will-change: scale; }

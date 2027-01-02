@@ -24,6 +24,12 @@ import counter3 from "@/assets/photos/o3-counter.jpg";
 import fragrance3 from "@/assets/photos/o3-fragrance.jpg";
 import souvenirCase from "@/assets/photos/o3-souvenir-case.jpg";
 import gifts3 from "@/assets/photos/o3-gifts.jpg";
+import entrance3 from "@/assets/photos/o3-entrance.jpg";
+import floorTall3 from "@/assets/photos/o3-floor-tall.jpg";
+import figures3 from "@/assets/photos/o3-figures.jpg";
+import jewellery3 from "@/assets/photos/o3-jewellery.jpg";
+import drums3 from "@/assets/photos/o3-drums.jpg";
+import chocolate4 from "@/assets/photos/o4-chocolate.jpg";
 import interior4 from "@/assets/photos/o4-interior.jpg";
 import drinks4 from "@/assets/photos/o4-drinks.jpg";
 import snacks4 from "@/assets/photos/o4-snacks.jpg";
@@ -63,6 +69,12 @@ export const photos = {
   fragrance3: p(fragrance3, "Fragrance wall", "Lit glass shelves of boxed international fragrances along one wall"),
   souvenirCase: p(souvenirCase, "Souvenir case", "Glass case of beaded, carved and painted Kenyan souvenirs"),
   gifts3: p(gifts3, "Shop floor", "Inside IDFC Outlet 3, with a wooden wall of African figures, a souvenir case, jewellery and fragrances"),
+  entrance3: p(entrance3, "Open doorway", "The open doorway of IDFC Outlet 3 between two lit windows, one with a blue globe and one with djembe drums"),
+  floorTall3: p(floorTall3, "Shop floor", "Inside IDFC Outlet 3, with a wooden wall of African figures above a glass case of souvenirs"),
+  figures3: p(figures3, "African figures", "Wooden shelves of bronze and painted African figures, among them a giraffe and a lion"),
+  jewellery3: p(jewellery3, "Jewellery cases", "Glass cases of rings, chains and bracelets"),
+  drums3: p(drums3, "Djembe drums", "Two djembe drums in the window of IDFC Outlet 3, with travel cushions on top"),
+  chocolate4: p(chocolate4, "Chocolate and confectionery", "Lit shelves of chocolate, biscuits and sweets"),
   interior4: p(interior4, "Shop floor", "Inside IDFC Outlet 4, with lit shelves of snacks, chocolate and tea beside drinks fridges"),
   drinks4: p(drinks4, "Fresh and cold", "Drinks fridges stocked with soft drinks, juice and water in IDFC Outlet 4"),
   snacks4: p(snacks4, "Chocolate and snacks", "Lit shelves of crisps, chocolate, biscuits and sweets"),
